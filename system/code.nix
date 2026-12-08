@@ -4,6 +4,7 @@
 	environment.systemPackages = with pkgs; [
 		# c/c++
 		gcc
+		gnumake
 		cmake
 		pkg-config
 

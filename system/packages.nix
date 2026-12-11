@@ -7,19 +7,20 @@
 		wget
 		curl
 		wl-clipboard
+		ripgrep
+		fd
 		zip
 		unzip
 		p7zip
 		libarchive
-		zathura
+		tree
 		htop
 		tmux
-		ripgrep
-		fd
 		brightnessctl
 
 		# misc
 		bibata-cursors
+		zathura
 		mullvad-browser
 	];
 }

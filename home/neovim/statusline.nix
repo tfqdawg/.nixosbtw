@@ -38,7 +38,7 @@
 			local right = {}
 			local ft = vim.bo.filetype
 			if ft ~= "" then table.insert(right, hl("StlFt", "[" .. ft .. "]")) end
-			table.insert(right, hl("StlPos", "%l:%c %p%% "))
+			table.insert(right, hl("StlPos", "%l:%c %p%%"))
 
 			return table.concat(left, sep) .. "%#StatusLine#%=" .. table.concat(right, sep)
 		end

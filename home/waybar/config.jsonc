@@ -1,0 +1,25 @@
+{
+	"layer": "top",
+	"height": 26,
+	"margin": "10 10 0 10",
+	"modules-left": [ "sway/workspaces" ],
+	"modules-right": [ "tray", "network", "pulseaudio", "battery", "clock", "custom/power" ],
+
+	"sway/workspaces": { "format": "{index}.", "on-click-right": "tofi-drun --drun-launch=true" },
+	"tray": { "icon-size": 13 },
+	"network": {
+		"format-wifi": "Wifi. {essid}",
+		"format-ethernet": "Eth. {ifname}",
+		"format-disconnected": "No Connection",
+		"on-click": "foot nmtui",
+		"tooltip": false
+	},
+	"pulseaudio": { "format": "Vol. {volume}%" },
+	"battery": { "format": "Bat. {capacity}%" },
+	"clock": { "format": "{:%a %d %b %I:%M %p}", "tooltip": false },
+	"custom/power": {
+		"format": "λ",
+		"tooltip": false,
+		"on-click": "${XDG_CONFIG_HOME:-$HOME/.config}/tofi/powermenu.sh"
+	}
+}

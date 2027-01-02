@@ -1,0 +1,25 @@
+width = 20%
+height = 25%
+padding-top = 25
+padding-bottom = 25
+padding-left = 25
+padding-right = 25
+
+border-width = 1
+outline-width = 0
+
+font = Iosevka NFM Medium
+font-size = 12
+prompt-text = "λ "
+prompt-padding = 5
+
+num-results = 10
+result-spacing = 3
+
+background-color = #0C0C0C
+border-color     = #767676
+text-color       = #B4B4B4
+prompt-color     = #B07878
+selection-color  = #B07878
+
+drun-launch = true

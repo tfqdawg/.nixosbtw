@@ -1,0 +1,30 @@
+@define-color BG #0C0C0C;
+@define-color FG #B4B4B4;
+@define-color GREY #767676;
+@define-color FOCUS #D0D0D0;
+@define-color ROSE #B07878;
+*{
+	background: @BG;
+	font-family: "Iosevka NFM";
+	font-size: 14px;
+	font-weight: bold;
+	min-height: 0;
+	padding: 0;
+	border-radius: 0;
+}
+
+#workspaces button label, #tray, #network, #pulseaudio, #battery, #clock{ font-style: italic; }
+
+#tray menu{ color: @FG; padding: 5px; }
+#tray menu menuitem:hover{ color: @ROSE; }
+
+#workspaces button{ color: @GREY; margin-left: 10px; }
+#workspaces button label{ font-size: 12px; background: transparent; }
+#workspaces button.focused{ color: @BG; background: @FOCUS; }
+
+#custom-sep{ color: @GREY; margin: 0 3px; }
+#tray{ color: @FG; margin: 0 10px; }
+#network{ color: @FG; }
+#pulseaudio{ color: @FG; }
+#battery{ color: @FG; }
+#clock{ color: @FG; margin-right: 10px; }
